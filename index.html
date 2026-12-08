@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F2E8DC" />
+  <title>كرت دعوة خالد &amp; لين</title>
+  <meta name="description" content="نتشرف بدعوتكم لحضور حفل زفاف خالد ولين — 23 ديسمبر 2026" />
+
+  <!-- WhatsApp / Open Graph Preview Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://aveniomedia.github.io/leen/" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:site_name" content="كرت دعوة خالد &amp; لين" />
+  <meta property="og:title" content="كرت دعوة خالد &amp; لين" />
+  <meta property="og:description" content="نتشرف بدعوتكم لحضور حفل زفاف خالد ولين — 23 ديسمبر 2026" />
+  <meta property="og:image" content="https://aveniomedia.github.io/leen/assets/og-card.jpg" />
+  <meta property="og:image:secure_url" content="https://aveniomedia.github.io/leen/assets/og-card.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="800" />
+  <meta property="og:image:height" content="800" />
+  <meta property="og:image:alt" content="كرت دعوة خالد &amp; لين" />
+
+  <!-- Twitter / Messaging Fallback -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="كرت دعوة خالد &amp; لين" />
+  <meta name="twitter:description" content="نتشرف بدعوتكم لحضور حفل زفاف خالد ولين — 23 ديسمبر 2026" />
+  <meta name="twitter:image" content="https://aveniomedia.github.io/leen/assets/og-card.jpg" />
+
+  <link rel="icon" type="image/jpeg" href="assets/og-card.jpg" />
+
+  <!-- Google Fonts matching the original calligraphy & serif typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Great+Vibes&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       ENVELOPE COVER OVERLAY
+  ========================================================== -->
+  <div id="envelope-overlay" class="envelope-overlay" role="button" tabindex="0" aria-label="افتح الدعوة">
+    <div class="envelope-scene">
+      <img
+        src="assets/envelope-cover.jpg"
+        alt="غلاف الدعوة"
+        class="envelope-img"
+      />
+      <div class="envelope-vignette"></div>
+      <div class="envelope-seal-glow" aria-hidden="true"></div>
+      <p class="envelope-hint">TAP THE SEAL TO OPEN</p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       FLOATING AUDIO MUTE / UNMUTE BUTTON
+  ========================================================== -->
+  <button
+    id="audio-toggle"
+    class="audio-toggle"
+    type="button"
+    aria-label="كتم الصوت"
+    title="تشغيل / كتم الموسيقى"
+  >
+    <!-- Speaker On -->
+    <svg id="icon-sound-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+      <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+    </svg>
+    <!-- Speaker Off -->
+    <svg id="icon-sound-off" class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+      <line x1="23" y1="9" x2="17" y2="15"></line>
+      <line x1="17" y1="9" x2="23" y2="15"></line>
+    </svg>
+  </button>
+
+  <!-- Optional custom audio player (configured via CUSTOM_MUSIC_URL in script.js) -->
+  <audio id="bg-music" loop preload="none"></audio>
+
+  <main id="invitation-main" class="invitation-main">
+    <!-- =======================================================
+         SECTION 1: HERO
+    ======================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="assets/hero-bg.svg" alt="" class="hero-bg-img" />
+        <div class="hero-soft-overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-bismillah" dir="rtl">بسم الله الرحمن الرحيم</p>
+        <p class="hero-kicker" dir="rtl">نتشرف بدعوتكم لحفل زفاف</p>
+
+        <h1 class="hero-names" dir="rtl">
+          <span class="name-word">لين</span>
+          <span class="name-amp" aria-hidden="true">&amp;</span>
+          <span class="name-word">خالد</span>
+        </h1>
+
+        <p class="hero-byline" dir="rtl">وذلك بمشيئة الله تعالى</p>
+        <p class="hero-date" dir="ltr">23 DECEMBER 2026</p>
+      </div>
+
+      <a href="#countdown" class="scroll-hint" aria-label="مرر للأسفل">
+        <span class="scroll-circle">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="5" x2="12" y2="19"></line>
+            <polyline points="19 12 12 19 5 12"></polyline>
+          </svg>
+        </span>
+        <span class="scroll-label">SCROLL</span>
+      </a>
+    </section>
+
+    <!-- =======================================================
+         SECTION 2: COUNTDOWN
+    ======================================================== -->
+    <section class="section countdown-section reveal" id="countdown">
+      <div class="container max-w-4xl">
+        <h2 class="section-heading" dir="rtl">العد التنازلي</h2>
+
+        <div class="countdown-grid" dir="ltr" aria-live="polite">
+          <div class="countdown-item">
+            <span class="countdown-number" id="cd-days">00</span>
+            <span class="countdown-label" dir="rtl">يوم</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-number" id="cd-hours">00</span>
+            <span class="countdown-label" dir="rtl">ساعات</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-number" id="cd-minutes">00</span>
+            <span class="countdown-label" dir="rtl">دقائق</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-number" id="cd-seconds">00</span>
+            <span class="countdown-label" dir="rtl">ثواني</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 3: CANDLES GARLAND DIVIDER
+    ======================================================== -->
+    <div class="candles-divider reveal" aria-hidden="true">
+      <img src="assets/divider-candles.svg" alt="" class="candles-img" />
+    </div>
+
+    <!-- =======================================================
+         SECTION 4: WELCOME
+    ======================================================== -->
+    <section class="section welcome-section reveal" id="welcome">
+      <div class="container max-w-2xl">
+        <h2 class="section-heading" dir="rtl">أهلاً وسهلاً!</h2>
+        <p class="welcome-body" dir="rtl">
+          ندعوكم بكل سرور للاحتفال ببداية حياتنا الأبدية بإذن الله<br />
+          ستجدون هنا كل ما تحتاجونه ليومنا المميز.
+        </p>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 5: FAMILIES
+    ======================================================== -->
+    <section class="section families-section reveal" id="families">
+      <div class="container max-w-2xl">
+        <p class="families-subtitle" dir="rtl">بمباركة خاصة من عائلتي العروسين</p>
+        <h2 class="section-heading families-heading" dir="rtl">عائلة</h2>
+
+        <div class="families-grid" dir="rtl">
+          <p class="family-name">زاهر محروس</p>
+          <p class="family-name">عامر قجعة</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 6: DETAILS, ORNATE ARCH & MAP
+    ======================================================== -->
+    <section class="section details-section reveal" id="details">
+      <div class="container max-w-4xl">
+        <h2 class="section-heading" dir="rtl">التفاصيل</h2>
+        <p class="details-subtitle" dir="rtl">كل ما تحتاج معرفته</p>
+
+        <!-- Ornate Arch Card -->
+        <div class="arch-wrapper">
+          <img src="assets/ornate-arch.svg" alt="" class="arch-frame-img" aria-hidden="true" />
+          <div class="arch-inner">
+            <h3 class="arch-heading" dir="rtl">العنوان</h3>
+            <p class="venue-name" dir="rtl">فندق جويل</p>
+            <p class="venue-time" dir="ltr">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span>From 7:00 PM</span>
+            </p>
+            <img src="assets/venue-sketch.svg" alt="رسم تخطيطي لمكان الحفل" class="venue-sketch-img" />
+          </div>
+        </div>
+
+        <!-- Google Maps Button -->
+        <div class="maps-cta-wrap">
+          <a
+            href="https://maps.app.goo.gl/uRjhescDQQyqLeq87"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="maps-btn"
+            dir="ltr"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Google Maps</span>
+          </a>
+        </div>
+
+        <!-- Embedded Google Map -->
+        <div class="map-embed-wrap">
+          <iframe
+            title="موقع الحفل - فندق جويل"
+            src="https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1s2CW2%2B8R5%D8%8C+%D9%85%D8%AF%D9%8A%D9%86%D8%A9+%D9%86%D8%B5%D8%B1%D8%8C+%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9+%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%E2%80%AC+4444170%D8%8C+%D9%85%D8%B5%D8%B1%E2%80%AD"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 7: SCHEDULE TIMELINE
+    ======================================================== -->
+    <section class="section schedule-section reveal" id="schedule">
+      <div class="container max-w-2xl">
+        <img src="assets/gramophone.svg" alt="جراموفون كلاسيكي" class="gramophone-img" />
+        <h2 class="section-heading schedule-heading" dir="rtl">برنامج اليوم</h2>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <p class="timeline-time" dir="ltr">7:00 PM</p>
+            <h3 class="timeline-title" dir="rtl">البداية</h3>
+            <p class="timeline-desc" dir="rtl">بدء الحفل</p>
+          </div>
+
+          <div class="timeline-line reveal" aria-hidden="true"></div>
+
+          <div class="timeline-item reveal">
+            <p class="timeline-time" dir="ltr">9:30 PM</p>
+            <h3 class="timeline-title" dir="rtl">العشاء</h3>
+            <p class="timeline-desc" dir="rtl">عشاء خاص</p>
+          </div>
+
+          <div class="timeline-line reveal" aria-hidden="true"></div>
+
+          <div class="timeline-item reveal">
+            <p class="timeline-time" dir="ltr">12:00 AM</p>
+            <h3 class="timeline-title" dir="rtl">النهاية</h3>
+            <p class="timeline-desc" dir="rtl">الرقص حتى الانتهاء</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         FILIGREE DIVIDER 1
+    ======================================================== -->
+    <div class="filigree-divider reveal" aria-hidden="true">
+      <img src="assets/divider-filigree.svg" alt="" class="filigree-img" />
+    </div>
+
+    <!-- =======================================================
+         SECTION 8: DUA / BLESSING CARD
+    ======================================================== -->
+    <section class="section dua-section reveal" id="dua">
+      <div class="container max-w-3xl">
+        <div class="dua-card">
+          <h2 class="section-heading dua-heading" dir="rtl">دعوة للعروسين</h2>
+          <p class="dua-body" dir="rtl">
+            اللهم اجعل حياتهما سكنًا ومودة ورحمة، وألّف بين قلبيهما واجمع بينهما على طاعتك
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         FILIGREE DIVIDER 2
+    ======================================================== -->
+    <div class="filigree-divider reveal" aria-hidden="true">
+      <img src="assets/divider-filigree.svg" alt="" class="filigree-img" />
+    </div>
+
+    <!-- =======================================================
+         SECTION 9: KIDS NOTE (FULL-BLEED SAGE BANNER)
+    ======================================================== -->
+    <section class="kids-banner reveal" id="kids-note">
+      <div class="container max-w-xl">
+        <h2 class="kids-heading" dir="rtl">ملاحظة بخصوص الأطفال</h2>
+        <p class="kids-body" dir="rtl">
+          نتمنى لأطفالكم ليلة هادئة وأحلاماً سعيدة في منازلهم
+        </p>
+        <p class="kids-closing" dir="rtl">نراكم قريباً!</p>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         SECTION 10: FOOTER
+    ======================================================== -->
+    <footer class="footer-section reveal" id="footer">
+      <div class="container max-w-2xl">
+        <p class="footer-names" dir="rtl">
+          <span>لين</span>
+          <span class="footer-amp" aria-hidden="true">&amp;</span>
+          <span>خالد</span>
+        </p>
+        <p class="footer-date" dir="ltr">23 December 2026</p>
+
+        <img src="assets/footer-arch.svg" alt="قوس الورد" class="footer-arch-img" />
+      </div>
+
+      <div class="signature-bar" dir="ltr">
+        <span><em>Made with love for</em> <strong>Khaled &amp; Leen</strong></span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
