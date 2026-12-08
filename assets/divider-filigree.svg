@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 120">
+  <defs>
+    <linearGradient id="filigreeGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e5c675" stop-opacity="0.4"/>
+      <stop offset="20%" stop-color="#d8ae4e"/>
+      <stop offset="50%" stop-color="#f2d680"/>
+      <stop offset="80%" stop-color="#d8ae4e"/>
+      <stop offset="100%" stop-color="#e5c675" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Central symmetrical gold scrollwork -->
+  <g fill="none" stroke="url(#filigreeGold)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Center finial & hanging teardrop -->
+    <path d="M 320,16 C 328,32 328,46 320,56 C 312,46 312,32 320,16 Z" stroke-width="2.2" fill="#f7e29c" fill-opacity="0.35"/>
+    <path d="M 320,56 L 320,74" stroke-width="2"/>
+    <path d="M 320,74 C 327,84 327,96 320,104 C 313,96 313,84 320,74 Z" stroke-width="2" fill="#f2d680" fill-opacity="0.45"/>
+
+    <!-- Left scrollwork -->
+    <path d="M 320,46 C 302,22 276,22 268,42 C 260,62 284,74 294,58" stroke-width="2.2"/>
+    <path d="M 314,56 C 280,58 242,76 202,62 C 174,52 152,38 118,52 C 88,64 56,64 24,58" stroke-width="2"/>
+    <path d="M 272,56 C 254,84 218,86 196,68" stroke-width="1.8"/>
+    <path d="M 218,66 C 206,40 176,34 166,52" stroke-width="1.7"/>
+    <path d="M 152,48 C 134,72 98,74 72,62" stroke-width="1.6"/>
+
+    <!-- Right scrollwork (mirror) -->
+    <path d="M 320,46 C 338,22 364,22 372,42 C 380,62 356,74 346,58" stroke-width="2.2"/>
+    <path d="M 326,56 C 360,58 398,76 438,62 C 466,52 488,38 522,52 C 552,64 584,64 616,58" stroke-width="2"/>
+    <path d="M 368,56 C 386,84 422,86 444,68" stroke-width="1.8"/>
+    <path d="M 422,66 C 434,40 464,34 474,52" stroke-width="1.7"/>
+    <path d="M 488,48 C 506,72 542,74 568,62" stroke-width="1.6"/>
+  </g>
+
+  <!-- Sage-green olive leaves tucked into left & right flourishes -->
+  <g fill="#8da27c" opacity="0.72" stroke="#6d825d" stroke-width="0.8">
+    <!-- Left leaves -->
+    <ellipse cx="146" cy="50" rx="14" ry="5" transform="rotate(-24 146 50)"/>
+    <ellipse cx="122" cy="56" rx="12" ry="4.5" transform="rotate(14 122 56)"/>
+    <ellipse cx="164" cy="60" rx="11" ry="4" transform="rotate(20 164 60)"/>
+    <!-- Right leaves -->
+    <ellipse cx="494" cy="50" rx="14" ry="5" transform="rotate(24 494 50)"/>
+    <ellipse cx="518" cy="56" rx="12" ry="4.5" transform="rotate(-14 518 56)"/>
+    <ellipse cx="476" cy="60" rx="11" ry="4" transform="rotate(-20 476 60)"/>
+  </g>
+</svg>

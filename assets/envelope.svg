@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Matte cotton paper texture -->
+    <filter id="paperNoise" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="4" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="
+        0 0 0 0 0.25
+        0 0 0 0 0.30
+        0 0 0 0 0.24
+        0 0 0 0.14 0" in="noise" result="coloredNoise"/>
+      <feComposite operator="in" in="coloredNoise" in2="SourceGraphic"/>
+    </filter>
+
+    <!-- Emboss shadow for debossed baroque pattern -->
+    <filter id="emboss" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="1.5" dy="2" stdDeviation="1.5" flood-color="#1e271c" flood-opacity="0.65"/>
+      <feDropShadow dx="-1" dy="-1.2" stdDeviation="1" flood-color="#76876d" flood-opacity="0.35"/>
+    </filter>
+
+    <!-- Flap shadow -->
+    <filter id="flapShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#141a13" flood-opacity="0.55"/>
+    </filter>
+
+    <!-- Metallic gold gradient for botanical seal -->
+    <linearGradient id="goldLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7df99"/>
+      <stop offset="28%" stop-color="#d7a444"/>
+      <stop offset="55%" stop-color="#fff0bc"/>
+      <stop offset="78%" stop-color="#b67f28"/>
+      <stop offset="100%" stop-color="#e5b85c"/>
+    </linearGradient>
+
+    <linearGradient id="goldLeafDark" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e4b759"/>
+      <stop offset="50%" stop-color="#9b691c"/>
+      <stop offset="100%" stop-color="#f3d689"/>
+    </linearGradient>
+
+    <filter id="sealShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="3" dy="7" stdDeviation="7" flood-color="#141a13" flood-opacity="0.6"/>
+    </filter>
+
+    <linearGradient id="sageBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4e5d48"/>
+      <stop offset="50%" stop-color="#42503d"/>
+      <stop offset="100%" stop-color="#354131"/>
+    </linearGradient>
+
+    <linearGradient id="sageFlap" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#53634c"/>
+      <stop offset="65%" stop-color="#465541"/>
+      <stop offset="100%" stop-color="#3b4936"/>
+    </linearGradient>
+
+    <linearGradient id="sageBottom" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#3a4735"/>
+      <stop offset="100%" stop-color="#485742"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base envelope body -->
+  <rect width="900" height="1200" fill="url(#sageBase)"/>
+
+  <!-- Side envelope folds -->
+  <polygon points="0,0 450,600 0,1200" fill="#465441" opacity="0.55"/>
+  <polygon points="900,0 450,600 900,1200" fill="#3a4636" opacity="0.55"/>
+
+  <!-- Bottom triangular flap -->
+  <path d="M 0,1200 L 420,635 Q 450,600 480,635 L 900,1200 Z" fill="url(#sageBottom)" stroke="#2e382a" stroke-width="2" filter="url(#flapShadow)"/>
+
+  <!-- Debossed Baroque Ornament on Bottom Flap -->
+  <g fill="none" stroke="#3c4a37" stroke-width="7" stroke-linecap="round" filter="url(#emboss)" opacity="0.9">
+    <path d="M 450,760 C 425,830 415,910 450,985 C 485,910 475,830 450,760 Z" fill="#42503d"/>
+    <path d="M 420,860 C 350,770 250,785 235,880 C 220,975 315,1020 360,945"/>
+    <path d="M 480,860 C 550,770 650,785 665,880 C 680,975 585,1020 540,945"/>
+    <path d="M 380,960 C 310,980 270,1050 310,1110 C 350,1165 430,1120 430,1045"/>
+    <path d="M 520,960 C 590,980 630,1050 590,1110 C 550,1165 470,1120 470,1045"/>
+    <path d="M 275,990 C 200,985 155,1040 175,1110"/>
+    <path d="M 625,990 C 700,985 745,1040 725,1110"/>
+  </g>
+
+  <!-- Top Triangular Flap (Pointed with soft rounded tip) -->
+  <path d="M -20,-20 L 920,-20 L 920,165 L 490,655 Q 450,700 410,655 L -20,165 Z" fill="url(#sageFlap)" stroke="#313c2d" stroke-width="2" filter="url(#flapShadow)"/>
+
+  <!-- Debossed Baroque Ornament on Top Flap -->
+  <g fill="none" stroke="#404e3b" stroke-width="7" stroke-linecap="round" filter="url(#emboss)" opacity="0.9">
+    <path d="M 450,340 C 420,270 420,195 450,130 C 480,195 480,270 450,340 Z" fill="#485742"/>
+    <path d="M 420,210 C 340,260 265,205 280,125 C 295,45 395,25 425,105"/>
+    <path d="M 480,210 C 560,260 635,205 620,125 C 605,45 505,25 475,105"/>
+    <path d="M 355,120 C 275,110 215,50 230,-10"/>
+    <path d="M 545,120 C 625,110 685,50 670,-10"/>
+  </g>
+
+  <!-- Subtle paper texture overlay -->
+  <rect width="900" height="1200" fill="#ffffff" opacity="0.22" filter="url(#paperNoise)" style="mix-blend-mode: overlay;"/>
+
+  <!-- 3D Metallic Gold Botanical Olive Branch Seal -->
+  <g transform="translate(450, 520)" filter="url(#sealShadow)">
+    <!-- Main curved stem -->
+    <path d="M -18,165 C 4,115 20,45 12,-28 C 6,-85 18,-130 28,-172" fill="none" stroke="url(#goldLeaf)" stroke-width="6.5" stroke-linecap="round"/>
+    <!-- Secondary right twig -->
+    <path d="M 4,125 C 38,95 75,65 108,35" fill="none" stroke="url(#goldLeafDark)" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Left leaves -->
+    <g fill="url(#goldLeaf)" stroke="#9e6d1d" stroke-width="1">
+      <!-- Top-left leaf -->
+      <path d="M 10,-90 C -22,-115 -42,-158 -36,-195 C -6,-172 16,-132 10,-90 Z"/>
+      <path d="M 6,-94 L -28,-178" stroke="#fff4cc" stroke-width="1.2" opacity="0.7"/>
+      <!-- Upper-mid left leaf -->
+      <path d="M 12,-42 C -26,-55 -62,-92 -66,-128 C -28,-112 6,-78 12,-42 Z"/>
+      <path d="M 8,-45 L -54,-114" stroke="#fff4cc" stroke-width="1.2" opacity="0.7"/>
+      <!-- Mid left leaf -->
+      <path d="M 11,8 C -30,0 -65,-30 -72,-62 C -34,-50 2,-22 11,8 Z"/>
+      <path d="M 7,5 L -58,-50" stroke="#fff4cc" stroke-width="1.2" opacity="0.7"/>
+      <!-- Lower left leaf -->
+      <path d="M 5,68 C -34,54 -56,18 -54,-16 C -22,-2 6,34 5,68 Z"/>
+      <path d="M 2,63 L -44,-2" stroke="#fff4cc" stroke-width="1.2" opacity="0.7"/>
+    </g>
+
+    <!-- Right leaves -->
+    <g fill="url(#goldLeaf)" stroke="#9e6d1d" stroke-width="1">
+      <!-- Top-right tall leaf -->
+      <path d="M 16,-98 C 12,-142 26,-184 48,-212 C 56,-172 44,-128 16,-98 Z"/>
+      <path d="M 19,-102 L 45,-195" stroke="#fff4cc" stroke-width="1.2" opacity="0.75"/>
+      <!-- Upper-right leaf -->
+      <path d="M 16,-35 C 24,-78 52,-110 82,-124 C 76,-84 48,-50 16,-35 Z"/>
+      <path d="M 20,-39 L 72,-112" stroke="#fff4cc" stroke-width="1.2" opacity="0.75"/>
+      <!-- Mid-right leaf -->
+      <path d="M 13,22 C 30,-16 62,-42 96,-48 C 82,-12 50,14 13,22 Z"/>
+      <path d="M 18,18 L 84,-38" stroke="#fff4cc" stroke-width="1.2" opacity="0.7"/>
+      <!-- Lower-right small branch leaves -->
+      <path d="M 38,94 C 52,60 82,34 114,24 C 102,58 72,84 38,94 Z"/>
+      <path d="M 52,82 C 82,66 112,62 134,70 C 108,88 78,94 52,82 Z"/>
+      <path d="M 18,118 C 46,112 76,116 98,132 C 68,142 38,136 18,118 Z"/>
+    </g>
+  </g>
+</svg>

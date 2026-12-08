@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+  <defs>
+    <radialGradient id="roseGrad" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fff8f2"/>
+      <stop offset="55%" stop-color="#f7dfd0"/>
+      <stop offset="100%" stop-color="#e4baa3"/>
+    </radialGradient>
+
+    <g id="rose">
+      <circle cx="0" cy="0" r="10.5" fill="url(#roseGrad)" stroke="#d9b29a" stroke-width="0.7"/>
+      <path d="M -5,-2 C -4,-6 4,-6 5,-1 C 6,4 -1,6 -4,3 C -6,0 -2,-3 2,-1" fill="none" stroke="#d5a68c" stroke-width="1" stroke-linecap="round"/>
+    </g>
+
+    <g id="leafPair">
+      <ellipse cx="-8" cy="0" rx="9" ry="4.2" fill="#5e784e" transform="rotate(-25 -8 0)"/>
+      <ellipse cx="8" cy="0" rx="9" ry="4.2" fill="#779264" transform="rotate(25 8 0)"/>
+    </g>
+  </defs>
+
+  <!-- Ivory Stone Threshold Step -->
+  <rect x="76" y="362" width="268" height="14" rx="2" fill="#efe6d8" stroke="#c8bda9" stroke-width="1.5"/>
+  <rect x="64" y="376" width="292" height="10" rx="2" fill="#e5dac8" stroke="#bfb39d" stroke-width="1.5"/>
+
+  <!-- White Wrought-Iron Garden Arch & Trellis Pillars -->
+  <g fill="none" stroke="#d9d1c2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer arch -->
+    <path d="M 96,362 L 96,154 A 114,114 0 0 1 324,154 L 324,362" stroke-width="5"/>
+    <!-- Inner arch -->
+    <path d="M 122,362 L 122,154 A 88,88 0 0 1 298,154 L 298,362" stroke-width="4.5"/>
+    <!-- Trellis crossbars left & right -->
+    <g stroke-width="1.8" opacity="0.9">
+      <line x1="96" y1="185" x2="122" y2="185"/><line x1="96" y1="215" x2="122" y2="215"/>
+      <line x1="96" y1="245" x2="122" y2="245"/><line x1="96" y1="275" x2="122" y2="275"/>
+      <line x1="96" y1="305" x2="122" y2="305"/><line x1="96" y1="335" x2="122" y2="335"/>
+      <line x1="298" y1="185" x2="324" y2="185"/><line x1="298" y1="215" x2="324" y2="215"/>
+      <line x1="298" y1="245" x2="324" y2="245"/><line x1="298" y1="275" x2="324" y2="275"/>
+      <line x1="298" y1="305" x2="324" y2="305"/><line x1="298" y1="335" x2="324" y2="335"/>
+    </g>
+  </g>
+
+  <!-- Slightly Open Double Wrought-Iron Gates (Perspective) -->
+  <g fill="none" stroke="#cfc6b5" stroke-width="2.2" stroke-linejoin="round">
+    <!-- Left gate -->
+    <path d="M 122,360 L 122,216 C 138,200 156,196 168,204 L 168,342 Z" fill="#faf5ec" fill-opacity="0.35"/>
+    <line x1="138" y1="205" x2="138" y2="354" stroke-width="1.4"/>
+    <line x1="154" y1="200" x2="154" y2="348" stroke-width="1.4"/>
+    <path d="M 122,272 L 168,262 M 122,315 L 168,304" stroke-width="1.5"/>
+    <path d="M 128,242 C 136,228 154,228 162,240" stroke-width="1.4"/>
+    <!-- Right gate -->
+    <path d="M 298,360 L 298,216 C 282,200 264,196 252,204 L 252,342 Z" fill="#faf5ec" fill-opacity="0.35"/>
+    <line x1="282" y1="205" x2="282" y2="354" stroke-width="1.4"/>
+    <line x1="266" y1="200" x2="266" y2="348" stroke-width="1.4"/>
+    <path d="M 298,272 L 252,262 M 298,315 L 252,304" stroke-width="1.5"/>
+    <path d="M 292,242 C 284,228 266,228 258,240" stroke-width="1.4"/>
+  </g>
+
+  <!-- Lush Climbing Sage Foliage Along the Arch -->
+  <g>
+    <!-- Base foliage clusters -->
+    <g fill="#4d6840" opacity="0.92">
+      <circle cx="96" cy="350" r="18"/><circle cx="114" cy="340" r="15"/><circle cx="102" cy="316" r="16"/>
+      <circle cx="112" cy="288" r="16"/><circle cx="100" cy="256" r="16"/><circle cx="110" cy="224" r="16"/>
+      <circle cx="102" cy="190" r="16"/><circle cx="108" cy="156" r="17"/><circle cx="120" cy="122" r="17"/>
+      <circle cx="142" cy="94" r="17"/><circle cx="174" cy="74" r="18"/><circle cx="210" cy="64" r="19"/>
+      <circle cx="246" cy="74" r="18"/><circle cx="278" cy="94" r="17"/><circle cx="300" cy="122" r="17"/>
+      <circle cx="312" cy="156" r="17"/><circle cx="318" cy="190" r="16"/><circle cx="310" cy="224" r="16"/>
+      <circle cx="320" cy="256" r="16"/><circle cx="308" cy="288" r="16"/><circle cx="318" cy="316" r="16"/>
+      <circle cx="306" cy="340" r="15"/><circle cx="324" cy="350" r="18"/>
+    </g>
+
+    <!-- Mid-tone sage leaves -->
+    <use href="#leafPair" x="92" y="330" transform="rotate(-15 92 330)"/>
+    <use href="#leafPair" x="108" y="298" transform="rotate(20 108 298)"/>
+    <use href="#leafPair" x="94" y="264" transform="rotate(-25 94 264)"/>
+    <use href="#leafPair" x="108" y="212" transform="rotate(15 108 212)"/>
+    <use href="#leafPair" x="98" y="168" transform="rotate(-20 98 168)"/>
+    <use href="#leafPair" x="128" y="106" transform="rotate(-40 128 106)"/>
+    <use href="#leafPair" x="164" y="76" transform="rotate(-18 164 76)"/>
+    <use href="#leafPair" x="210" y="60"/>
+    <use href="#leafPair" x="256" y="76" transform="rotate(18 256 76)"/>
+    <use href="#leafPair" x="292" y="106" transform="rotate(40 292 106)"/>
+    <use href="#leafPair" x="322" y="168" transform="rotate(20 322 168)"/>
+    <use href="#leafPair" x="312" y="212" transform="rotate(-15 312 212)"/>
+    <use href="#leafPair" x="326" y="264" transform="rotate(25 326 264)"/>
+    <use href="#leafPair" x="312" y="298" transform="rotate(-20 312 298)"/>
+    <use href="#leafPair" x="328" y="330" transform="rotate(15 328 330)"/>
+  </g>
+
+  <!-- Blush & Cream Garden Roses Dotted Around the Arch -->
+  <g>
+    <use href="#rose" x="96" y="336"/>
+    <use href="#rose" x="114" y="296"/>
+    <use href="#rose" x="102" y="250"/>
+    <use href="#rose" x="114" y="204"/>
+    <use href="#rose" x="106" y="156"/>
+    <use href="#rose" x="124" y="114"/>
+    <use href="#rose" x="156" y="84"/>
+    <use href="#rose" x="192" y="66"/>
+    <use href="#rose" x="228" y="66"/>
+    <use href="#rose" x="264" y="84"/>
+    <use href="#rose" x="296" y="114"/>
+    <use href="#rose" x="314" y="156"/>
+    <use href="#rose" x="306" y="204"/>
+    <use href="#rose" x="318" y="250"/>
+    <use href="#rose" x="306" y="296"/>
+    <use href="#rose" x="324" y="336"/>
+    <!-- Smaller rosebuds -->
+    <use href="#rose" x="110" y="360" transform="scale(0.75) translate(36,120)"/>
+    <use href="#rose" x="310" y="360" transform="scale(0.75) translate(104,120)"/>
+  </g>
+</svg>

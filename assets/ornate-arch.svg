@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="archGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c9a14a"/>
+      <stop offset="30%" stop-color="#f3dfa2"/>
+      <stop offset="55%" stop-color="#b88e3a"/>
+      <stop offset="80%" stop-color="#ead28c"/>
+      <stop offset="100%" stop-color="#9c752b"/>
+    </linearGradient>
+
+    <linearGradient id="ivoryArch" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e5d5b5"/>
+      <stop offset="35%" stop-color="#fcf7ec"/>
+      <stop offset="65%" stop-color="#f4ead4"/>
+      <stop offset="100%" stop-color="#d8c39b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Pointed Arch Frame -->
+  <path d="M 60,860 L 60,340 C 60,185 160,72 300,18 C 440,72 540,185 540,340 L 540,860 Z"
+        fill="url(#ivoryArch)" stroke="url(#archGold)" stroke-width="5"/>
+
+  <!-- Inner Arch Cutout (reveals cream #F2E8DC background) -->
+  <path d="M 105,820 L 105,345 C 105,220 185,126 300,82 C 415,126 495,220 495,345 L 495,820 Z"
+        fill="#F2E8DC" stroke="url(#archGold)" stroke-width="3.5"/>
+
+  <!-- Molded step lines along arch & columns -->
+  <path d="M 74,848 L 74,342 C 74,196 168,88 300,36 C 432,88 526,196 526,342 L 526,848 Z"
+        fill="none" stroke="url(#archGold)" stroke-width="2" opacity="0.8"/>
+  <path d="M 90,834 L 90,344 C 90,208 176,106 300,58 C 424,106 510,208 510,344 L 510,834 Z"
+        fill="none" stroke="url(#archGold)" stroke-width="1.8" opacity="0.75"/>
+
+  <!-- Gothic Trefoil & Cusped Tracery inside the Arch Crown -->
+  <g fill="none" stroke="url(#archGold)" stroke-width="3" stroke-linejoin="round">
+    <!-- Cusped inner arch line -->
+    <path d="M 105,345 C 115,295 142,272 174,268 C 192,232 224,218 258,224 C 276,202 290,192 300,184 C 310,192 324,202 342,224 C 376,218 408,232 426,268 C 458,272 485,295 495,345"
+          fill="#F2E8DC" stroke-width="3.2"/>
+
+    <!-- Tracery spandrel fill backdrop -->
+    <path d="M 105,345 C 105,220 185,126 300,82 C 415,126 495,220 495,345
+             C 485,295 458,272 426,268 C 408,232 376,218 342,224 C 324,202 310,192 300,184
+             C 290,192 276,202 258,224 C 224,218 192,232 174,268 C 142,272 115,295 105,345 Z"
+          fill="url(#ivoryArch)" opacity="0.55" stroke="url(#archGold)" stroke-width="2.5"/>
+
+    <!-- Central Trefoil Medallion -->
+    <circle cx="300" cy="134" r="24" fill="#F2E8DC" stroke-width="2.8"/>
+    <path d="M 300,115 C 314,115 318,129 307,136 C 317,144 310,156 300,149 C 290,156 283,144 293,136 C 282,129 286,115 300,115 Z"
+          fill="none" stroke-width="2"/>
+
+    <!-- Symmetrical Lancet Petals Left & Right -->
+    <path d="M 272,155 C 245,165 225,192 225,220 C 254,214 278,195 292,172 Z" fill="#F2E8DC" stroke-width="2.4"/>
+    <path d="M 328,155 C 355,165 375,192 375,220 C 346,214 322,195 308,172 Z" fill="#F2E8DC" stroke-width="2.4"/>
+
+    <!-- Side Rose Eyelets -->
+    <ellipse cx="195" cy="216" rx="16" ry="24" transform="rotate(28 195 216)" fill="#F2E8DC" stroke-width="2.4"/>
+    <ellipse cx="405" cy="216" rx="16" ry="24" transform="rotate(-28 405 216)" fill="#F2E8DC" stroke-width="2.4"/>
+
+    <ellipse cx="150" cy="264" rx="12" ry="18" transform="rotate(42 150 264)" fill="#F2E8DC" stroke-width="2.2"/>
+    <ellipse cx="450" cy="264" rx="12" ry="18" transform="rotate(-42 450 264)" fill="#F2E8DC" stroke-width="2.2"/>
+  </g>
+
+  <!-- Column Capitals (Left & Right) -->
+  <g fill="url(#ivoryArch)" stroke="url(#archGold)" stroke-width="2.5">
+    <path d="M 48,332 L 116,332 L 108,354 L 56,354 Z"/>
+    <rect x="52" y="324" width="60" height="9" rx="2"/>
+    <path d="M 484,332 L 552,332 L 544,354 L 492,354 Z"/>
+    <rect x="488" y="324" width="60" height="9" rx="2"/>
+  </g>
+
+  <!-- Molded Base Plinth -->
+  <rect x="48" y="848" width="504" height="16" rx="2" fill="url(#ivoryArch)" stroke="url(#archGold)" stroke-width="2.8"/>
+</svg>

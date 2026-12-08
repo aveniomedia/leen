@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <defs>
+    <linearGradient id="hornOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8e3a0"/>
+      <stop offset="30%" stop-color="#c9973b"/>
+      <stop offset="60%" stop-color="#fae9b4"/>
+      <stop offset="85%" stop-color="#8b5e18"/>
+      <stop offset="100%" stop-color="#c39036"/>
+    </linearGradient>
+
+    <radialGradient id="hornInner" cx="42%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#fff4cd"/>
+      <stop offset="38%" stop-color="#d4a043"/>
+      <stop offset="72%" stop-color="#7c5215"/>
+      <stop offset="100%" stop-color="#472d08"/>
+    </radialGradient>
+
+    <linearGradient id="mahogany" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4e2618"/>
+      <stop offset="30%" stop-color="#7c3e26"/>
+      <stop offset="55%" stop-color="#5d2c1b"/>
+      <stop offset="85%" stop-color="#3c1b10"/>
+      <stop offset="100%" stop-color="#2a1109"/>
+    </linearGradient>
+
+    <linearGradient id="mahoganyTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#87452c"/>
+      <stop offset="100%" stop-color="#431f13"/>
+    </linearGradient>
+
+    <filter id="gramShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#362415" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#gramShadow)">
+    <!-- Brass Support Elbow & Tone Arm -->
+    <path d="M 225,212 C 258,205 262,160 228,136" fill="none" stroke="url(#hornOuter)" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 225,212 C 258,205 262,160 228,136" fill="none" stroke="#6d4710" stroke-width="1.5"/>
+
+    <!-- Brass Fluted Horn -->
+    <path d="M 232,142 C 212,166 175,186 128,176 C 85,166 76,118 96,74 C 118,32 168,22 204,48 C 234,70 245,112 232,142 Z"
+          fill="url(#hornOuter)" stroke="#7a5114" stroke-width="2"/>
+
+    <!-- Horn Interior Bell -->
+    <ellipse cx="148" cy="108" rx="64" ry="72" transform="rotate(-24 148 108)"
+             fill="url(#hornInner)" stroke="#f6dfa0" stroke-width="3.5"/>
+
+    <!-- Scalloped Fluting Lines inside Bell -->
+    <g stroke="#6b440e" stroke-width="1.4" opacity="0.55" fill="none">
+      <path d="M 164,120 L 106,66"/>
+      <path d="M 164,120 L 138,44"/>
+      <path d="M 164,120 L 178,44"/>
+      <path d="M 164,120 L 204,76"/>
+      <path d="M 164,120 L 92,102"/>
+      <path d="M 164,120 L 102,144"/>
+      <path d="M 164,120 L 146,168"/>
+      <path d="M 164,120 L 196,156"/>
+    </g>
+    <!-- Deep horn throat -->
+    <ellipse cx="174" cy="126" rx="14" ry="18" transform="rotate(-24 174 126)" fill="#2d1a04"/>
+
+    <!-- Mahogany Wooden Cabinet Base -->
+    <!-- Top perspective surface -->
+    <polygon points="88,236 184,210 278,238 184,268" fill="url(#mahoganyTop)" stroke="#33170d" stroke-width="1.5"/>
+    <!-- Front-left face -->
+    <polygon points="88,236 184,268 184,316 88,282" fill="url(#mahogany)" stroke="#2c130a" stroke-width="1.5"/>
+    <!-- Front-right face -->
+    <polygon points="184,268 278,238 278,284 184,316" fill="#411e12" stroke="#2c130a" stroke-width="1.5"/>
+
+    <!-- Molded bottom plinth -->
+    <polygon points="80,282 184,318 286,284 286,294 184,328 80,292" fill="#32150c"/>
+
+    <!-- Brass corner pillars -->
+    <rect x="93" y="242" width="6" height="40" rx="2" fill="url(#hornOuter)"/>
+    <rect x="181" y="270" width="6" height="44" rx="2" fill="url(#hornOuter)"/>
+    <rect x="269" y="244" width="6" height="38" rx="2" fill="url(#hornOuter)"/>
+
+    <!-- Brass Nameplate on front-left -->
+    <polygon points="122,262 156,273 156,288 122,277" fill="url(#hornOuter)" stroke="#6c4711" stroke-width="1"/>
+
+    <!-- Brass Crank Handle on right -->
+    <path d="M 240,272 L 260,268 C 266,267 268,274 262,277" fill="none" stroke="url(#hornOuter)" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="264" cy="272" r="5" fill="#d9a84c" stroke="#6c4711" stroke-width="1"/>
+
+    <!-- Vinyl Record on Turntable -->
+    <ellipse cx="182" cy="236" rx="58" ry="18" fill="#181615" stroke="url(#hornOuter)" stroke-width="2.5"/>
+    <ellipse cx="182" cy="236" rx="44" ry="13" fill="none" stroke="#3c3734" stroke-width="1"/>
+    <ellipse cx="182" cy="236" rx="30" ry="9" fill="none" stroke="#3c3734" stroke-width="1"/>
+    <ellipse cx="182" cy="236" rx="14" ry="4.5" fill="#b4812f"/>
+    <circle cx="182" cy="235" r="2.5" fill="#f7e2a0"/>
+
+    <!-- Needle Tonearm resting on vinyl -->
+    <path d="M 234,214 L 200,234" stroke="url(#hornOuter)" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="200" cy="234" r="5.5" fill="url(#hornOuter)" stroke="#6c4711" stroke-width="1"/>
+  </g>
+</svg>
